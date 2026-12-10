@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Bandly</string>
+    <string name="login_eslogan">Encuentra bandas, encuentra gente.</string>
+    <string name="login_entrar">Entrar</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_sin_cuenta">¿No tienes cuenta? Crear cuenta</string>
+    <string name="logo_descripcion">Logotipo de Bandly</string>
+</resources>

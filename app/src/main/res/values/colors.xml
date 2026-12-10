@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="paper">#F5F1E8</color>
+    <color name="ink">#1A1A1A</color>
+    <color name="muted">#7A7A7A</color>
+    <color name="soft">#D9D4C7</color>
+
+    <color name="strength_weak">#C0392B</color>
+    <color name="strength_medium">#E67E22</color>
+    <color name="strength_good">#F1C40F</color>
+    <color name="strength_strong">#27AE60</color>
+</resources>
